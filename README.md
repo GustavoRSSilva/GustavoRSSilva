@@ -11,5 +11,6 @@ I lead a 14 person engineering org across smart contracts, infrastructure, front
 - [Blueprint for a Remote Engineering Team](https://gussilva.com/posts/blueprint-for-a-remote-engineering-team)
 
 ### Elsewhere
-- [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
+- [LinkedIn](https://www.linkedin.com/in/gustavorssilva/)
+- [X](https://x.com/GustavoRSSilva)
 - hello@gussilva.com
