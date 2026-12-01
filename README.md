@@ -1,13 +1,15 @@
-🌟 Engineer Manager at Blueprint Finance | Blockchain Innovator 🚀 | Ethereum Advocate 🌐 | Decentralized Finance (DeFi) Enthusiast 📈 | Building the Future of Web3 🛠️
+# Gus Silva (Gustavo Silva)
 
-👋 Greetings! I'm Gustavo Silva, a Engineer Manager at Blueprint Finance, a global blockchain technology pioneer. My journey is all about driving innovation and fostering adoption in the exciting world of blockchain, Ethereum, and Web3 technologies.
+Engineering Manager at **Blueprint Finance**, based in **Porto, Portugal**, remote first.
 
-🌟 What Defines My Path:
-- 💡 Blockchain Visionary: Envisioning the transformative potential of blockchain technology for businesses and society.
-- 📈 DeFi Aficionado: Spearheading groundbreaking projects in the ever-evolving world of decentralized finance.
-- 🛠️ Open Source Contributor: Committed to advancing the blockchain ecosystem by collaborating on open-source projects.
+I lead a 14 person engineering org across smart contracts, infrastructure, frontend, QA and security, working on cross chain vault infrastructure in DeFi. Previously Staff Software Engineer at **Consensys** and co founder and CTO of **dcatracker.com**.
 
-🚀 Let's Connect:
-📬 I'm always eager to connect with fellow blockchain enthusiasts, developers, and innovators. Whether it's exploring Web3 possibilities, discussing DeFi strategies, or collaborating on exciting ventures, feel free to reach out! 📩
+**Website:** [gussilva.com](https://gussilva.com) · [About](https://gussilva.com/about) · [Speaking](https://gussilva.com/speaking) · [Working with me](https://gussilva.com/working-with-me)
 
-🔗 Connect with me on LinkedIn: [GustavoRSSilva](https://www.linkedin.com/in/gustavorssilva/)
+### Writing
+- [The $292M Verifier: Anatomy of the KelpDAO rsETH Exploit](https://gussilva.com/posts/kelpdao-rseth-exploit)
+- [Blueprint for a Remote Engineering Team](https://gussilva.com/posts/blueprint-for-a-remote-engineering-team)
+
+### Elsewhere
+- [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
+- hello@gussilva.com
